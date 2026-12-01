@@ -1,0 +1,6 @@
+check,value,detail
+"Rules found (real skills, min support 5%)",862.0,"lift ≥ 1.2, confidence ≥ 0.5, one skill after then"
+"Rules found (shuffled skills, mean of 5)",0.6,each skill column shuffled on its own (baseline)
+Highest lift of any skill pair (real),7.988,pairs with support ≥ 5%
+"Highest lift of any skill pair (shuffled, mean of 5)",1.229,1 = no link
+Top-20 rules stable in both halves,16.0,out of 20
