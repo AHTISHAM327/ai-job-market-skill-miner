@@ -1,0 +1,6 @@
+check,value,detail,verdict
+Label shuffle (best model),0.333,± 0.041; guessing is about 0.33,PASS
+"Logistic regression, + job family: v0 (raw text) vs v1 (cleaned)",0.567,"v0 0.581 → v1 0.567 (difference -0.014, noise 0.049)",PASS: same within noise
+"Random forest, + skills + job family: v0 (raw text) vs v1 (cleaned)",0.594,"v0 0.599 → v1 0.594 (difference -0.005, noise 0.038)",PASS: same within noise
+Pay columns among the clues,0.0,"min/med/max/normalized salary, pay period, currency",PASS
+Repeats removed before the split,22.0,same title + company + description,PASS
