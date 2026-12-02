@@ -1,0 +1,16 @@
+feature,importance,std
+family_v1,0.0411,0.0516
+experience,0.0384,0.0259
+leadership,0.0149,0.0185
+etl,0.0148,0.0178
+machine learning,0.0117,0.0195
+snowflake,0.0068,0.0041
+data warehouse,0.0059,0.0068
+tableau,0.0056,0.0089
+scikit-learn,0.0049,0.006
+power bi,0.0041,0.0025
+work_type,0.0041,0.0235
+redshift,0.0025,0.0061
+kubernetes,0.0023,0.0046
+data modeling,0.002,0.0066
+communication,0.0019,0.0061

@@ -1,0 +1,17 @@
+model,features,macro_f1,std,train_f1,accuracy,params
+Always guess one band,Job details only,0.166,0.002,0.167,0.333,-
+Logistic regression,Job details only,0.508,0.02,0.53,0.52,{'C': 0.1}
+Decision tree,Job details only,0.501,0.023,0.523,0.516,"{'max_depth': 5, 'min_samples_leaf': 10}"
+Random forest,Job details only,0.514,0.03,0.527,0.531,"{'max_depth': 6, 'min_samples_leaf': 8}"
+Always guess one band,+ skills,0.166,0.002,0.167,0.333,-
+Logistic regression,+ skills,0.568,0.038,0.687,0.575,{'C': 0.1}
+Decision tree,+ skills,0.515,0.036,0.729,0.522,"{'max_depth': 8, 'min_samples_leaf': 1}"
+Random forest,+ skills,0.586,0.042,0.872,0.593,"{'max_depth': None, 'min_samples_leaf': 2}"
+Always guess one band,+ job family,0.166,0.002,0.167,0.333,-
+Logistic regression,+ job family,0.567,0.029,0.594,0.584,{'C': 0.1}
+Decision tree,+ job family,0.536,0.034,0.63,0.553,"{'max_depth': 8, 'min_samples_leaf': 1}"
+Random forest,+ job family,0.57,0.033,0.638,0.585,"{'max_depth': 6, 'min_samples_leaf': 2}"
+Always guess one band,+ skills + job family,0.166,0.002,0.167,0.333,-
+Logistic regression,+ skills + job family,0.581,0.026,0.696,0.589,{'C': 0.1}
+Decision tree,+ skills + job family,0.556,0.055,0.751,0.562,"{'max_depth': 8, 'min_samples_leaf': 1}"
+Random forest,+ skills + job family,0.594,0.032,0.847,0.602,"{'max_depth': None, 'min_samples_leaf': 2}"
