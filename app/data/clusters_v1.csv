@@ -1,0 +1,9 @@
+cluster,name,kind,postings,top_words,top_titles,median_pay_usd,pay_postings
+1,Data Analytics and BI,Job family,310,"reports, reporting, analyst, analysis, data analyst, management",data analyst; senior data analyst; business intelligence analyst,95680,121
+6,Machine Learning and AI Engineering,Job family,251,"ai, learning, machine learning, machine, ml, models",machine learning engineer; senior machine learning engineer; data scientist,185500,83
+2,Data Engineering (AWS/Spark),Job family,228,"engineer, aws, client, spark, contract, data engineer",data engineer; data analyst; gcp data engineer,125000,47
+5,Cloud Data Engineering (Azure/ETL),Job family,223,"azure, data engineer, pipelines, cloud, engineer, data engineering",data engineer; senior data engineer; lead data engineer,140000,68
+3,Data Science and Statistics,Job family,198,"data science, analytics, statistical, statistics, analysis, learning",data scientist; data analyst; senior data scientist,150000,71
+0,Unclear / mixed data roles,Doubtful,20,"convey complicated, business faces, clear visualizations, day issues, visualizations convey, data straightforward",data analyst; data science intern ( apr 30); nlp/data science/data analysis(intern apr 30),,0
+4,Generic Company Text,Not a job family,320,"company, time, people, world, based, help",data analyst; senior data engineer; data engineer,157900,160
+7,Background-check / Unrelated Text,Not a job family,28,"criminal, philippines, background inquiries, regarding criminal, criminal background, capitalone",senior data engineer; senior lead engineer - generative ai infrastructure (remote-eligible); data engineer,,0
