@@ -1,0 +1,4 @@
+min_support,skill_groups,rules,top_rule,top_lift
+0.03,2008,1901,docker → kubernetes,12.386
+0.05,914,862,tensorflow → pytorch,7.988
+0.1,248,215,gcp → cloud,2.682
